@@ -1,0 +1,23 @@
+public class Main {
+
+    public static void main(String[] args) {
+        figure(8, 15);
+    }
+    public static void figure(int h, int w) {
+        if (h < 1 || w < 1) {
+            System.out.println("h и w должны быть >= 1");
+            return;
+        }
+        int H = Math.min(h, w);
+        for (int row = 0; row < H; row++) {
+            int s = row;
+            for (int i = 0; i < w - row; i++) {
+                if (i == s) {
+                    continue;
+                }
+                System.out.print(i % 10);
+            }
+            System.out.println();
+        }
+    }
+}
